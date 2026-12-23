@@ -1,22 +1,23 @@
 ===== System Information =====
-Date: Tue Dec 22 13:13:58 UTC 2026
+Date: Wed Dec 23 12:54:45 UTC 2026
 User: runner
 Uptime:
- 13:13:58 up 0 min,  0 users,  load average: 0.35, 0.08, 0.03
+ 12:54:45 up 0 min,  0 users,  load average: 1.05, 0.28, 0.10
 Disk Usage:
-Filesystem       Size  Used Avail Use% Mounted on
-/dev/root        145G   59G   86G  41% /
-tmpfs            7.9G     0  7.9G   0% /dev/shm
-tmpfs            3.2G  1.1M  3.2G   1% /run
-none             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
-none             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
-/dev/nvme0n1p13  989M   80M  842M   9% /boot
-/dev/nvme0n1p15  105M  6.3M   99M   7% /boot/efi
-none             1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
-tmpfs            1.6G  8.0K  1.6G   1% /run/user/1001
-none             1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
-none             1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+Filesystem            Size  Used Avail Use% Mounted on
+tmpfs                 3.1G  1.2M  3.1G   1% /run
+/dev/mapper/cow-root  145G   56G   90G  39% /
+tmpfs                 7.7G     0  7.7G   0% /dev/shm
+efivarfs              128K  3.6K  120K   3% /sys/firmware/efi/efivars
+none                  1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                  1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p13       989M   98M  824M  11% /boot
+/dev/nvme0n1p15       105M  6.3M   99M   7% /boot/efi
+none                  1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+tmpfs                 1.6G  8.0K  1.6G   1% /run/user/1001
+none                  1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none                  1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
 Memory Usage:
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       1.3Gi        13Gi        41Mi       1.6Gi        14Gi
+Mem:            15Gi       1.3Gi        12Gi        42Mi       1.6Gi        14Gi
 Swap:          3.0Gi          0B       3.0Gi
